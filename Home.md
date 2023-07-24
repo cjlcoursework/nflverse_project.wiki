@@ -1,14 +1,15 @@
 ## NFL machine learning capstone
+
 - [project presentation](Presentation)
 
-- [project proposal](Project Proposal)
+- [project proposal](Proposal)
 
-- [project approach](Project Approach)
+- [project approach](Approach)
 
-- [project structure](Project Structure)
+- [project structure](Structure)
 
-- [project workflow](Solution Workflow)
+- [project workflow](Workflow)
 
-- [project summary](Project Conclusion)
+- [project summary](Conclusion)
 
 - [project code](https://github.com/cjlcoursework/nflverse_project)
