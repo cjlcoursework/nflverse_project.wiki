@@ -1,6 +1,6 @@
-We were able to achieve some success using nflverse data for machine learning.  
+Using the nflverse data for machine learning is **feasible**. 
 
-Using the data for machine learning is **therefore feasible**. Going one step further to create a more interesting model is not out of the question but would require more effort than we had time for in this POC. 
+We were able to achieve some success using nflverse data for machine learning.  Tis project is just a proof of concept, so getting to a sustainable production solution will require more effort.    
 
 <br>
 
