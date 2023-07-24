@@ -7,14 +7,16 @@ You can find the code for this project [Here](https://github.com/cjlcoursework/n
 ### Content
 
 
-- [project presentation](Presentation). -- the main 'write-up' for understanding the project
+- [Presentation](Presentation). -- the main 'write-up' for understanding the project
 
-- [project proposal](Proposal). -- a Problem Statement which is part of the rubric 
+- [Proposal](Proposal). -- a Problem Statement which is part of the rubric 
 
-- [project approach](Approach). -- My high level approach to the project
+- [Approach](Approach). -- My high level approach to the project
 
-- [project structure](Structure) -- how the project files and directories are structured
+- [Structure](Structure) -- how the project files and directories are structured
 
-- [project workflow](Workflow)
-- [project summary](Conclusion)
-- [project code](https://github.com/cjlcoursework/nflverse_project)
+- [Workflow](Workflow). -- high level view of the solution
+
+- [Conclusion](Conclusion). -- Summary and recommendation
+
+- [Get the code](https://github.com/cjlcoursework/nflverse_project)
