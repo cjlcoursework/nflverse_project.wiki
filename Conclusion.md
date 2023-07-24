@@ -4,9 +4,7 @@ Using the data for machine learning is **therefore feasible**. Going one step fu
 
 <br>
 
-<div style="background-color: teal; padding: 10px;">
-    <h3 style="color: white;">Supporting Evidence</h3>
-</div>
+## Supporting Evidence
 
 
 <div style="border: 1px solid rgba(13, 74, 102, 0.4); margin: 1px 0;"></div>
@@ -16,7 +14,7 @@ Using the data for machine learning is **therefore feasible**. Going one step fu
 ### <font color=teal>Experiment one:</font>
 
 
-[Run using AWS Sagmaker Studio](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances/nfl-project-2021-10-04-22-01-01-001)
+[Run using AWS Sagemaker Studio](https://us-west-2.console.aws.amazon.com/sagemaker/home?region=us-west-2#/notebook-instances/nfl-project-2021-10-04-22-01-01-001)
 
 
 ##### <font color="#0d4a66">Objective:</font>
