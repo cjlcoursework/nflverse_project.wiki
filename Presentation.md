@@ -718,3 +718,12 @@ The model actually return percentage probabilities of wins and losses, and we us
 
 <img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_2022_results.png" width="100%" />
 
+
+# Next steps
+
+- merge the history from experiment two back into the original dataset so we can see which teams where predicted incorrectly and why.
+
+- retry experiment 1 based on the findings from experiment 2
+
+- containerize and serve the model - not as a public API, but as a private demo of the API process.
+
