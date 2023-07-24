@@ -86,10 +86,12 @@ Once we have the data in an NFL database, we can query and prepare the data for 
 3. merge the features `merge_team_week_features()` - this job merges the features with the core play-by-play data
 
 I mentioned earlier that although these steps run autonomously, we can also run them manually run them from:
-- notebook [nfl_load_nflverse_data_demo.ipynb](notebooks/nfl_load_nflverse_data_demo.ipynb) runs each step manually end-to-end.
-- notebook [nfl_perform_feature_selection_demo.ipynb](notebooks/nfl_load_nflverse_feature_selection_demo.ipynb) re-runs just the feature selection model for additional demo and charts.
+- notebook [nfl_load_nflverse_data_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_load_nflverse_data_demo.ipynb) runs each step manually end-to-end.
+- notebook [nfl_perform_feature_selection_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_perform_feature_selection_demo.ipynb) re-runs just the feature selection model for additional demo and charts.
 
 The autonomous job is orchestrated in the nfl_main.py script:
+
+
 ```python
 
 def ingest_nflverse_data():
