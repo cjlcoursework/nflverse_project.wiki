@@ -139,7 +139,7 @@ For example there can be a column like "field_goal_result" that will be null for
 I've already described why I think a database is appropriate for this project, so let's take a shallow dive into the design next.
 
 ### Database design
-  The final schema is documented here:  [Database schema](nfl_database_schema.sql) and it's a trade off between a true generalized data source, and a data source that is optimized for the experiments that I want to run.  I'm not going to go into the details of the schema here, but I will explain the design decisions that I made.
+  The final schema is documented here:  [Database schema](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/doc/nfl_project_docs/nfl_database_schema.sql) and it's a trade off between a true generalized data source, and a data source that is optimized for the experiments that I want to run.  I'm not going to go into the details of the schema here, but I will explain the design decisions that I made.
 
 Overall, here is the way I dimensioned the nflverse data
 
