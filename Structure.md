@@ -2,9 +2,9 @@ The project is structured as follows:
 
 - source for EDA jobs in the root of the src/ directory:
 
-      These run autonomously, but can also be run manually from the notebooks/nfl_load_nflverse_data_demo.ipynb notebook
+These run autonomously, but can also be run manually from the **nfl_load_nflverse_data_demo.ipynb** notebook
 
-  - nfl_00_load_nflverse_data.py   - downloads the nflverse data into local storage
+  - [nfl_00_load_nflverse_data.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_00_load_nflverse_data.py)   - downloads the nflverse data into local storage
   - nfl_01_build_nfl_database.py   - builds the nfl database from the nflverse data
   - nfl_02_prepare_weekly_stats.py - merges metrics from all datasets into a single stats dataset
   - nfl_03_perform_feature_selection.py - performs feature selection on the nfl data
