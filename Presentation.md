@@ -17,8 +17,10 @@ I'm going to cover the following in this presentation:
 
 - If that doesn't work right away, then aggregate the data to the game level and see if I can predict wins and losses.  The goal there is harder, but the implementation is simpler, the outcome is more measurable (the team either wins or loses) and our goal is just to prove the concept that the data can produce any insights using a simple machine learning model.
 
-Spoiler alert.  I was not able to experiment 1 - predict play calling.  I'll explain why I think that is, and what I would do differently next time.  Experiment 2 - game wins and losses experiment - had better success.
-
+<blockquote>
+Spoiler alert. <br>
+I was not able to experiment 1 - predict play calling.  I'll explain why I think that is, and what I would do differently next time.  Experiment 2 - game wins and losses experiment - had better success.
+</blockquote>
 
 # The nflverse data
 For data, I looked at a few options and ultimately decided to stick to the NFLVerse data set, which is a collection of data sets that contain play by play data for every NFL game since 2016.  The data set is available from the nflverse GitHub site: https://nflverse.r-universe.dev/nflversedata.  It's a great body of data and represents the hard and smart work of a few contributors.  It's obvious that a lot of time and effort has gone into providing a nice dataset.
