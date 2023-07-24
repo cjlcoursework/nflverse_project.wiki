@@ -76,10 +76,11 @@ The ETL for this project is 'job' focused, meaning that downloading, imputing, a
 
 One can argue that feature selection is not really an ETL job, but I'm going to include it because it is automated at this point and could be a source of validation when I re-pull the data from nflverse - the 'best' features should remain the same - or else the model may have drifted.  
 
-There are two 'ETL' notebooks provided with this project (nfl_load_nflverse_data_demo.ipynb and nfl_perform_feature_selection_demo.ipynb). They are meant as a demo of the ETL job steps. They are just calling job steps manually.  And they overlap:  nfl_perform_feature_selection_demo is re-running the feature selection job for additional visuals.
+The project is meant to run in Python but there are 'ETL' notebooks provided as well. They are meant as a demo of the ETL job steps. They just calling job steps manually.  And they overlap:  nfl_perform_feature_selection_demo is re-running the feature selection job for additional visuals.
 
 Find them in the notebooks section of the project: [notebooks](https://github.com/cjlcoursework/nflverse_project/tree/14786c6c93beb48f63fd321036c0f2882376921b/notebooks)
 
+<br>
 
 ## The Workflow
 There are five overall steps to the ETL job:
