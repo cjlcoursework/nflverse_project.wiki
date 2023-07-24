@@ -5,9 +5,10 @@
 
 
 # Introduction
-In this write-up I'm going to share my journey to use machine learning to analyse NFL games.   I know that's a bit vague, but I'll explain. This project is more about exploration than anything else. I am fascinated with AI and machine learning, and although I'm not interested in betting on games, I am interested in the application of machine learning to real-life challenges - such as NFL sports - which is another guilty pleasure for me personally.  
+In this write-up I'll share my journey to use machine learning to analyse NFL games.  I am fascinated with AI and machine learning, and although I'm not interested in betting on games, I'm also enjoy keeping up with the NFL season.    
 
-I'm going to cover the following:
+I'm going to cover the following in this presentation:
+
 - Understand the data and it's limitations at a very high level
 - Dig into the data and break it up into more useable (for me) datasets, so I can query for any number of experiments requiring different levels of aggregation
 - Go for broke and try to use that data for predicting play calling - whether a team will pass or run based on the down, distance and field position
