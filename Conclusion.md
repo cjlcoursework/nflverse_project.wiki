@@ -1,11 +1,4 @@
-< [Back](main.md)
-
-<div style="background-color: teal; padding: 10px;">
-    <h3 style="color: white;">Conclusion</h3>
-</div>
-<div style="border: 1px solid rgba(13, 74, 102, 0.4); margin: 1px 0;"></div>
-
-
+# Conclusion
 We were able to achieve some success using nflverse data for machine learning.  Using the data for machine learning is therefore feasible. Going one step further to create a more interesting model is not out of the question but would require more effort than we had time for in this POC. 
 
 <br>
