@@ -1,7 +1,4 @@
-<br>
-<h3 style="color: purple;">Problem Statement</h3>
-<div style="border: 1px solid rgba(147, 112, 219, 0.4); margin: 1px 0;"></div>
-<br>
+# Problem Statement
 
 
 
