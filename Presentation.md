@@ -5,13 +5,16 @@
 
 
 # Introduction
-In this write-up I'll share my journey to use machine learning to analyse NFL games.  I am fascinated with AI and machine learning, and although I'm not interested in betting on games, I'm also enjoy keeping up with the NFL season.    
+In this write-up I'll share my journey to use machine learning to analyse NFL games.  I am fascinated with AI and machine learning, and I also enjoy keeping up with the NFL seasons.  This project is a happy confluence of both.   
 
 I'm going to cover the following in this presentation:
 
 - Understand the data and it's limitations at a very high level
+
 - Dig into the data and break it up into more useable (for me) datasets, so I can query for any number of experiments requiring different levels of aggregation
+
 - Go for broke and try to use that data for predicting play calling - whether a team will pass or run based on the down, distance and field position
+
 - If that doesn't work right away, then aggregate the data to the game level and see if I can predict wins and losses.  The goal there is harder, but the implementation is simpler, the outcome is more measurable (the team either wins or loses) and our goal is just to prove the concept that the data can produce any insights using a simple machine learning model.
 
 Spoiler alert.  I was not able to experiment 1 - predict play calling.  I'll explain why I think that is, and what I would do differently next time.  Experiment 2 - game wins and losses experiment - had better success.
