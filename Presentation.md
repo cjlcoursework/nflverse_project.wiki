@@ -93,15 +93,19 @@ There are five overall steps to the ETL job:
 
 <img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/nfl.png" width="1000" height="400" />
 
-These steps slot into two major jobs:
 
-The first is getting the data from nflverse into local 'data-at-rest'.  This is a two step process:
+These are really two major jobs here, each having a few steps.   The first job is getting the data from nflverse into local database, and the second is preparing the data for our specific application:
+
 1. download the data: `read_nflverse_datasets()` - this is the main job that downloads the data from nflverse
 2. create the database: `create_nfl_database()` - this job creates the database and tables
 
-Why do we need a database?  It's an arguable choice, but I'm coming from the point of view that we don't really know how to use the data yet, and so the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways. 
+Why do we need a database?  It's an arguable choice, but I'm coming from the point of view that we don't really know how to use the data yet, and so the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  
 
-Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  I'm going to focus on experiment 2 at this point.  We prepare for the experiment 2 model in three steps:
+So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways. 
+
+Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  I'm going to focus on experiment 2 at this point.  
+
+We prepare for the experiment 2 model in three steps:
 1. prepare the weekly stats `prepare_team_week_dataset()` - this job merges the data into a single dataset
 2. perform feature selection `perform_team_week_feature_selection()` - this job performs feature selection on the data
 3. merge the features `merge_team_week_features()` - this job merges the features with the core play-by-play data
