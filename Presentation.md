@@ -25,11 +25,15 @@ I was not able to experiment 1 - predict play calling.  I'll explain why I think
 <br>
 
 # The nflverse data
-For data, I looked at a few options and ultimately decided to stick to the NFLVerse data set, which is a collection of data sets that contain play by play data for every NFL game since 2016.  The data set is available from the nflverse GitHub site: https://nflverse.r-universe.dev/nflversedata.  It's a great body of data and represents the hard and smart work of a few contributors.  It's obvious that a lot of time and effort has gone into providing a nice dataset.
+I looked at a few options for getting NFL data and ultimately decided to stick to the **nflverse** dataset, which is a collection of data sets that contain play by play data for every NFL game since 2016.    
+
+It's a great body of data and represents the hard and smart work of a few contributors.  It's obvious that a lot of time and effort has gone into providing a nice dataset.
 
 Here's thier GitHub site: [GitHub repository](https://github.com/nflverse)
 
-Nflverse provides a wide variety of table and schemas ranging from a play-by-play breakdown to which officials participated in which games.  The site is large and I found it a little difficult to navigate, but the basic data can be found here: [nflverse data](https://github.com/nflverse/nflverse-data/releases).   They also provide schemas for the data, which is very helpful.  I've stored a copy of the schemas in this project under the /docs folder because I can't seem to find them again after first discovering them. The data itself is provided in a wide format, which is sensible for publishing, but I think needs to be transformed to perform any experiments.  I'll explain why later.
+Nflverse provides datasets ranging from a play-by-play breakdown to which officials participated in which games.  The site is large and I found it a little difficult to navigate, but the basic data can be found here: [nflverse data](https://github.com/nflverse/nflverse-data/releases).   
+
+They also provide schemas for the data, which is very helpful.  I've stored a copy of the schemas in this project under the /docs folder because I can't seem to find them again after first discovering them. 
 
 The data that I decided to use for this initial projects was:
 
