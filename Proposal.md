@@ -3,7 +3,6 @@
     <h3 style="color: white;">Project Description</h3>
 </div>
 
-< [Back](main.md)
 
 <br>
 <h3 style="color: purple;">Problem Statement</h3>
