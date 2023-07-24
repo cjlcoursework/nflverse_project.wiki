@@ -1,10 +1,9 @@
 
-![NFL Workflow](../.gitbook/assets/NFL/nfl.png)
+![NFL Workflow](<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/nfl.png" alt="Project Files" width="100%">)
 <br>
 
 The jobs are meant to run autonomously, but for demo purposes we can manually run the ETL and feature selection jobs from the notebooks/nfl_load_nflverse_data_demo.ipynb notebook.
-- <font color=teal>**nfl_load_nflverse_data_demo.ipynb**</font> - demos manually running the load and build jobs (nfl_00 - 01)
-- <font color=teal>**nfl_perform_feature_selection_demo.ipynb**</font> - demos manually running weekly stats and feature selection jobs (nfl_02 - 04)
+
 
 | Job                                                         | Stage         | Description                                                  |
 |-------------------------------------------------------------|---------------|--------------------------------------------------------------|
