@@ -1,15 +1,7 @@
 
+---
 
-<div style="background-color: teal; padding: 10px;">
-    <h3 style="color: white;">NFL Machine Learning Proof of Concept</h3>
-</div>
-
-# Project documentation
-
-- [Project](project.md)
-- [Setup](setup.md)
-- [Workflow](workflow.md)
-- [Summary](summary.md)
+# NFL Machine Learning Proof of Concept
 
 
 # Table of contents
