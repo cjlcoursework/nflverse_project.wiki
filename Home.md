@@ -1,41 +1,7 @@
 
-
 <div style="background-color: teal; padding: 10px;">
     <h3 style="color: white;">NFL Machine Learning Proof of Concept</h3>
 </div>
-
-# Project documentation
-
-- [Project](project.md)
-- [Setup](setup.md)
-- [Workflow](workflow.md)
-- [Summary](summary.md)
-
-
-# Table of contents
-- [Introduction](#introduction)
-- [The nflverse data](#the-nflverse-data)
-- [ETL workflows](#etl-workflows)
-  - [Stubs and shortcuts](#stubs-and-shortcuts)
-  - [ETL jobs](#etl-jobs)
-  - [The workflow](#the-workflow)
-  - [Reading the nflverse data](#reading-the-nflverse-data)
-- [Database creation](#database-creation)
-  - [Database design](#database-design)
-  - [Significant conversions](#significant-conversions)
-  - [Play by play (pbp)](#play-by-play-pbp)
-  - [Play actions](#play-actions)
-  - [Player events](#player-events)
-  - [Player_participation](#player_participation)
-- [Feature selection](#feature-selection)
-  - [create weekly offense and defense stats](#create-weekly-offense-and-defense-stats)
-  - [use sklearn for correlation to the target (win/loss) column](#use-sklearn-for-correlation-to-the-target-winloss-column)
-  - [use XGBoost for feature importance](#use-xgboost-for-feature-importance)
-  - [merge the new offense and defense features with the core play-by-play data](#merge-the-new-offense-and-defense-features-with-the-core-play-by-play-data)
-- [Modeling](#modeling)
-  - [Experiment 1 - predict play calling](#experiment-1---predict-play-calling)
-  - [Experiment 2 - predict wins and losses](#experiment-2---predict-wins-and-losses)
-
 
 # Introduction
 In this write-up I'm going to share my journey to use machine learning to analyse NFL games.   I know that's a bit vague, but I'll explain. This project is more about exploration than anything else. I am fascinated with AI and machine learning, and although I'm not interested in betting on games, I am interested in the application of machine learning to real-life challenges - such as NFL sports - which is another guilty pleasure for me personally.  
