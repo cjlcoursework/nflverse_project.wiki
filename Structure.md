@@ -1,25 +1,36 @@
 The project is structured as follows:
 
-- source for EDA jobs in the root of the src/ directory:
 
-These run autonomously, but can also be run manually from the **nfl_load_nflverse_data_demo.ipynb** notebook
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/project_files.png" alt="Project Files" width="100%">
+
+
+- source for EDA jobs are in the root of the src/ directory:
+
+These jobs run autonomously, but can also be run manually from the **nfl_load_nflverse_data_demo.ipynb** notebook
 
   - [nfl_00_load_nflverse_data.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_00_load_nflverse_data.py)   - downloads the nflverse data into local storage
-  - nfl_01_build_nfl_database.py   - builds the nfl database from the nflverse data
-  - nfl_02_prepare_weekly_stats.py - merges metrics from all datasets into a single stats dataset
-  - nfl_03_perform_feature_selection.py - performs feature selection on the nfl data
-  - nfl_04_merge_game_features.py - merge our features with the core nfl play actions dataset
 
-  - nfl_main.py - orchestrates the jobs above
-  - config.py - configuration file for the project
+  - [nfl_01_build_nfl_database.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_01_build_nfl_database.py)   - builds the nfl database from the nflverse data
+
+  - [nfl_02_prepare_weekly_stats.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_02_prepare_weekly_stats.py) - merges metrics from all datasets into a single stats dataset
+
+  - [nfl_03_perform_feature_selection.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_03_perform_feature_selection.py) - performs feature selection on the nfl data
+
+  - [nfl_04_merge_game_features.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_04_merge_game_features.py) - merge our features with the core nfl play actions dataset
+
+  - [nfl_main.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/nfl_main_job.py) - orchestrates the jobs above
+
+  - [config.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/configs.py) - configuration file for the project
 
 <br> 
 
 - 3 notebooks in the root of the notebooks/ directory:
 
-  - nfl_load_nflverse_data_demo.ipynb - demos manually running the load and build jobs (nfl_00 - 01)
-  - nfl_perform_feature_selection_demo.ipynb - demos manually running weekly stats and feature selection jobs (nfl_02 - 04)
-  - nfl_win_loss_classification_experiment2.ipynb - experiment 2 notebook
+  - [nfl_load_nflverse_data_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_load_nflverse_data_demo.ipynb) - demos manually running the load and build jobs (nfl_00 - 01)
+
+  - [nfl_perform_feature_selection_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_perform_feature_selection_demo.ipynb) - demos manually running weekly stats and feature selection jobs (nfl_02 - 04)
+
+  - [nfl_win_loss_classification_experiment2.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_win_loss_classification_experiment2.ipynb) - experiment 2 notebook
 
 <br>
 
@@ -33,5 +44,3 @@ These run autonomously, but can also be run manually from the **nfl_load_nflvers
 
 <br>
 
-
-<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/project_files.png" alt="Project Files" width="100%">
