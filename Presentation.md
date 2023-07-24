@@ -103,9 +103,10 @@ Why do we need a database?  It's an arguable choice, but I'm coming from the poi
 
 So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways. 
 
-Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  I'm going to focus on experiment 2 at this point.  
+Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  
 
 We prepare for the experiment 2 model in three steps:
+
 1. prepare the weekly stats `prepare_team_week_dataset()` - this job merges the data into a single dataset
 2. perform feature selection `perform_team_week_feature_selection()` - this job performs feature selection on the data
 3. merge the features `merge_team_week_features()` - this job merges the features with the core play-by-play data
