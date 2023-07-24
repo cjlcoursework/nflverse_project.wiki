@@ -395,7 +395,7 @@ def correlate_to_target(df: pd.DataFrame, target_column: str, top_n: int) -> (pd
 
 example offense correlation to win/loss from [Feature selection notebook](../../notebooks/nfl_load_nflverse_feature_selection_demo.ipynb)
 
-<img src="../../images/correlations.png" width="700" height="600" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/correlations.png" width="100%" />
 
 ### use xgboost to get feature importance
 
@@ -436,7 +436,7 @@ def calc_feature_importance(X: pd.DataFrame, y: pd.Series, top_n=30) -> (pd.Data
 
 example from [Feature selection notebook](../../notebooks/nfl_load_nflverse_feature_selection_demo.ipynb)
 
-<img src="../../images/feature_importance.png" width="700" height="600" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/feature_importance.png" width="100%" />
 
 
 ### merge the new offense and defense features with the core play-by-play data
@@ -655,7 +655,7 @@ This chart shows how the model learned the data over several iterations (epochs)
 
 - The accuracy metric - how well the model predicted on the validations set - was also ok, but I still have some concern about how high the validation split accuracy started almost immediately, and although it did improve, the improvement was not smooth or deep.  
 
-<img src="../../images/ml_loss_accuracy.png" width="900" height="500" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_loss_accuracy.png" width="100%" />
 
 ##### The explainer
 The SHAP explainer helps us to understand what features the model learned were important to make predictions. 
@@ -665,7 +665,7 @@ Looking at what the model chose, I think that many of the nflverse features are 
 It might help to explain some of the features seen in the chart:  In order to be able to offset the stats of any two teams I needed to combine their stats together in one record.  That's why we see for example 'carries_aop' and 'carries_hop' - these represent the 'carries' of the **away** team (suffixed by _aop) and the carries of the **home** team (suffixed by _hop) .  The same is true for the defensive stats.  The 'home' and 'away' monikers are not important - they could just as easily been 'my_team', 'your_team', but 'home' and 'away' were easy to implement. The important thing is that the model is able to learn the difference between any two teams and offset the stats accordingly.
 
 
-<img src="../../images/ml_shap.png" width="800" height="600" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_shap.png" width="100%" />
 
 
 ##### 'Predicting' the 2022 season
@@ -688,5 +688,5 @@ The model is reasonably accurate in that the wins predicted are actually wins (p
 
 The model actually return percentage probabilities of wins and losses, and we use a threshold of 50% to determining whether a row was a win or loss for a given team. In some cases it might be okay to improve the balance between precision and recall by tweaking that threshold, say, setting t to 60%, but in this case I think that would just be overfitting.
 
-<img src="../../images/ml_2022_results.png" width="850" height="600" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_2022_results.png" width="100%" />
 
