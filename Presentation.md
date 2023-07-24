@@ -39,7 +39,7 @@ The data that I decided to use for this initial projects was:
 
 |data| description|
 | --- | --- | 
-| pbp (play-by-play)  | Play-by-play data from the nflverse package | 
+| pbp               | Play-by-play data from the nflverse package | 
 | pbp_participation | For each play this provide the arrays of offense and defense plays on that play |
 | player_stats | Provides statistics for each player  |
 | players| Player position and ID mappings  | |
@@ -50,6 +50,7 @@ The data that I decided to use for this initial projects was:
 
 My copy of the nflverse schemas (I can't locate the nflverse originals) is here:  [nflverse schemas](https://github.com/cjlcoursework/nflverse_project/tree/14786c6c93beb48f63fd321036c0f2882376921b/doc/nflverse_schemas)
 
+<br>
 
 # ETL workflows
 
@@ -57,11 +58,18 @@ My copy of the nflverse schemas (I can't locate the nflverse originals) is here:
 A software implementation will typically have a few common side-cars that are not part of the core implementation but are necessary for the software to run.  These are things like configuration, logging, alerts, etc.  I'm not going to spend a lot of time on these because they are not the focus of the project. 
 
 I'm just going to use some very simple stubs and shortcuts to get the job done.  I'll list them here, but I won't go into detail.
+
 - **configuration** - I'm just using one very rudimentary configuration python configuration file: [config.py](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/src/configs.py)
+
 - **alerts** - incidents are all sent to subroutines that don't do anythin but log to the console
+
 - **logging** - I'm just using the python logging library to log to the console
+
 - **streaming** - I'm not using any streaming or messaging services
+
 - **API** - I'm not creating any API's yet, but as a next step I do plan to create a simple API to serve the model. I'll re-use existing games to feed the API a game at a time. I've already used those games for my test set, so we'll just be able to test the mechanics of the API, not the model itself.
+
+<br>
 
 ## ETL jobs
 The ETL for this project is 'job' focused, meaning that downloading, imputing, and validating the nflverse files happens in Python code autonomously without manual intervention.  The ETL is orchestrated by the nfl_main.py script, which is also meant to run autonomously.
