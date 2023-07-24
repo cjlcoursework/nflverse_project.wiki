@@ -1,3 +1,5 @@
+---
+
 ## Problem Statement
 
 
@@ -21,6 +23,8 @@
 - Because we have 2 weeks to decide whether to green-light a project to predict NFL game outcomes, we will not try to perfect either the model or the data.  
     We'll just see if we can get something working with a single input supervised model.
     We do not have access to the NFL API, which may provide better data.
+
+---
 
 ## Approach
 
