@@ -19,4 +19,3 @@ You can find the code for this project [Here](https://github.com/cjlcoursework/n
 
 - [Conclusion](Conclusion). -- Summary and recommendation
 
-- [Get the code](https://github.com/cjlcoursework/nflverse_project)
