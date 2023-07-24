@@ -1,5 +1,4 @@
-# Problem Statement
-
+## Problem Statement
 
 
 ### <font color=teal>Motivation</font>
@@ -23,10 +22,7 @@
     We'll just see if we can get something working with a single input supervised model.
     We do not have access to the NFL API, which may provide better data.
 
-<br>
-<h1 style="color: purple;">Approach</h1>
-<div style="border: 1px solid rgba(147, 112, 219, 0.4); margin: 1px 0;"></div>
-<br>
+## Approach
 
 ### <font color=teal>Dimension the data</font>
 - Use the nflverse site data.  It's free and has a lot of data.
