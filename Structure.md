@@ -26,9 +26,9 @@ These jobs run autonomously, but can also be run manually from the **nfl_load_nf
 
 - 3 notebooks in the root of the notebooks/ directory:
 
-  - [nfl_load_nflverse_data_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_load_nflverse_data_demo.ipynb) - demos manually running the load and build jobs (nfl_00 - 01)
+  - [nfl_load_nflverse_data_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_load_nflverse_data_demo.ipynb) - manually run the load and build jobs (nfl_00 - 01)
 
-  - [nfl_perform_feature_selection_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_perform_feature_selection_demo.ipynb) - demos manually running weekly stats and feature selection jobs (nfl_02 - 04)
+  - [nfl_perform_feature_selection_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_perform_feature_selection_demo.ipynb) - manually run stats and feature selection jobs (nfl_02 - 04)
 
   - [nfl_win_loss_classification_experiment2.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_win_loss_classification_experiment2.ipynb) - experiment 2 notebook
 
