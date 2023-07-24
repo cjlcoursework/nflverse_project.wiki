@@ -1,3 +1,3 @@
 # hello world
 
-[Main](home.dm)
+[Main](home.md)
