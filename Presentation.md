@@ -70,7 +70,7 @@ There are five overall steps to the ETL job:
 - [x] perform feature selection `perform_team_week_feature_selection()` - this job performs feature selection on the data
 - [x] merge the features `merge_team_week_features()` - this job merges the features with the core play-by-play data
 
-<img src="../../images/nfl.png" width="1000" height="400" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/nfl.png" width="1000" height="400" />
 
 These steps slot into two major jobs:
 
