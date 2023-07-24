@@ -604,7 +604,7 @@ As a next step I plan to go back and re-run this experiment with less data curat
 
 ## Experiment 2:  Predicting wins and losses
 
-Notebook : [Experiment 2 win/loss classification](../../notebooks/nfl_win_loss_classification.ipynb)
+Notebook : [Experiment 2 win/loss classification](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_win_loss_classification_experiment2.ipynb)
 
 Lets' be clear. I don't intend to bet any of my hard-earned money on games during the 2023 season using this model.  That's not the goal of this experiment, which is just to see whether we can use nflverse data to predict wins and losses better that a guess, and maybe, maybe, maybe as well as some statistical models, with less effort (and less ingenuity). 
 
