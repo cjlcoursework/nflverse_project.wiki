@@ -3,6 +3,10 @@
     <h3 style="color: white;">NFL Machine Learning Proof of Concept</h3>
 </div>
 
+
+
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/nfl.png" width="100%" alt="loss_accuracy"  />
+
 # Introduction
 In this write-up I'm going to share my journey to use machine learning to analyse NFL games.   I know that's a bit vague, but I'll explain. This project is more about exploration than anything else. I am fascinated with AI and machine learning, and although I'm not interested in betting on games, I am interested in the application of machine learning to real-life challenges - such as NFL sports - which is another guilty pleasure for me personally.  
 
