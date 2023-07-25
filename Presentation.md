@@ -154,7 +154,7 @@ Source code: [nfl_00_load_nflverse_data](https://github.com/cjlcoursework/nflver
 There's nothing fancy here.  The goal is to get the data from nflverse to my location without risk that something goes wrong.  If something does go wrong at this stage the only thing we need to troubleshoot is the download itself, not any transformations.  I played with asynchronous downloads, but given the data size it was not worth the added complexity.  The data is not that big and the download is not that slow.  I just used the requests library to download the data.  I did incorporate a Thread pool executor, but honestly I think that was more for fun than practicality.
 
 
-# Database creation
+## Database creation
 
 - the nflverse data is monthithic for good reason I think - it would be overly difficult to publish and document a lot of little normalized datasets
 
