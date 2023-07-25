@@ -145,6 +145,8 @@ if __name__ == '__main__':
     prepare_team_week_data()
 ```
 
+<br>
+
 ## Reading the nflverse data 
 
 Source code: [nfl_00_load_nflverse_data](https://github.com/cjlcoursework/nflverse_project/blob/c6ebaa24db6d7f3b7a3f5a755822307b2be3b23e/src/nfl_00_load_nflverse_data.py)
