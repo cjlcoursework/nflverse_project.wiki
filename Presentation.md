@@ -629,6 +629,8 @@ def aggregate_game_stats(df: DataFrame):
 
 <br>
 
+<br>
+
 # Modeling
 
 ## Experiment 1:  Predict play calling
@@ -645,6 +647,9 @@ My original assumption was that placing defensive stats like number of tackles o
 As a next step I plan to go back and re-run this experiment with less data curation.  
 
 <br>
+
+<br>
+
 
 ## Experiment 2:  Predicting wins and losses
 
