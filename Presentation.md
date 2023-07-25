@@ -108,25 +108,23 @@ The first job includes the following 2 steps:
 <br>
 
 
-<panel>
+<blockquote>
 Why do we need a database?  <br>
 It's an arguable question, but the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  
-
-
-So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways.
-
-</panel>
+</blockquote>
 
 <br>
 
 
-Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  
+Once we have the data in an NFL database, the next job is to prepare the data for experiments as outlined in the code block below.  
 
 We prepare for the experiment 2 model in three steps:
 
 1. prepare the weekly stats `prepare_team_week_dataset()` - this job merges the data into a single dataset
 2. perform feature selection `perform_team_week_feature_selection()` - this job performs feature selection on the data
 3. merge the features `merge_team_week_features()` - this job merges the features with the core play-by-play data
+
+<br>
 
 I mentioned earlier that although these steps run autonomously, we can also run them manually run them from:
 - notebook [nfl_load_nflverse_data_demo.ipynb](https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/notebooks/nfl_load_nflverse_data_demo.ipynb) runs each step manually end-to-end.
