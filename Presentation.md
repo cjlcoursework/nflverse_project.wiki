@@ -241,7 +241,12 @@ Overall, here is the way I dimensioned the nflverse data
   </tr>
 </table>
 
-### Significant conversions
+<br>
+
+<br>
+
+
+## Significant conversions
 
 ### <font color=teal>Play by play (pbp)</font>
 The pbp table is a wealth of information that contains every play for every week in every season.  It's delivered as a wide sparse table with information at different cardinality.
