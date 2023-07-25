@@ -9,13 +9,13 @@ In this write-up I'll share my journey to use machine learning to analyse NFL ga
 
 I'm going to cover the following in this presentation:
 
-- Understand the data and it's limitations at a very high level
+- Understand the **nflverse** data and it's limitations at a high level
 
-- Dig into the data and break it up into more useable (for me) datasets, so I can query for any number of experiments requiring different levels of aggregation
+- Dig into the data and break it up into more useable datasets, so I can aggregate differently for any number of experiments.
 
-- Go for broke and try to use that data for predicting play calling - whether a team will pass or run based on the down, distance and field position
+- Experiment 1:  Go for broke and try to use that data for predicting play calling - whether a team should pass or run based on the down, distance, and game situation.
 
-- If that doesn't work right away, then aggregate the data to the game level and see if I can predict wins and losses.  The goal there is harder, but the implementation is simpler, the outcome is more measurable (the team either wins or loses) and our goal is just to prove the concept that the data can produce any insights using a simple machine learning model.
+- Experiment 2: If experiment 1 doesn't work right away, then aggregate the data to the game level and see if we can predict wins and losses.  The goal there is harder, but the implementation is simpler, the outcome is more measurable (the team either wins or loses) and our goal is just to prove the concept that the data can produce any insights using a simple machine learning model.
 
 <blockquote>
 Spoiler alert. <br>
