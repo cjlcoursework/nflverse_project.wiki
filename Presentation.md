@@ -108,11 +108,11 @@ It's an arguable question, but the data needs to 'serve' several different exper
 <br>
 
 So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways.
+
 </blockquote>
 
 <br>
 
-So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways. 
 
 Once we have the data in an NFL database, we can query and prepare the data for experiments as outlined in the code block below.  
 
