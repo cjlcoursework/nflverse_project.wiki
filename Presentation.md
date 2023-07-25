@@ -376,10 +376,6 @@ These tables were merged into a single table that I could use for feature select
     <td style="vertical-align: top;">we also roll-up player stats into counts in the same way we do for player_events</td>
   </tr>
   <tr>
-    <td style="vertical-align: top;">player_stats</td>
-    <td style="vertical-align: top;">we also roll-up player stats into counts in the same way we do for player_events</td>
-  </tr>
-  <tr>
     <td style="vertical-align: top;">injuries</td>
     <td style="vertical-align: top;">merge an abbreviated player injury_status into weekly player stats</td>
   </tr>
