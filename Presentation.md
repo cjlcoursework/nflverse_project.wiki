@@ -107,14 +107,15 @@ The first job includes the following 2 steps:
 
 <br>
 
-```
+
+<panel>
 Why do we need a database?  <br>
 It's an arguable question, but the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  
 
 
 So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways.
 
-```
+</panel>
 
 <br>
 
