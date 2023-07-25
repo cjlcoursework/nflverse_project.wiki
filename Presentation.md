@@ -99,7 +99,18 @@ These are really two major jobs here, each having a few steps.   The first job i
 1. download the data: `read_nflverse_datasets()` - this is the main job that downloads the data from nflverse
 2. create the database: `create_nfl_database()` - this job creates the database and tables
 
-Why do we need a database?  It's an arguable choice, but I'm coming from the point of view that we don't really know how to use the data yet, and so the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  
+<br>
+
+<blockquote>
+Why do we need a database?  <br>
+It's an arguable question, but the data needs to 'serve' several different experiments.  In any of those experiences we would need to split up the monolithic datasets into more joinable sets that are the right level of cardinality and for which the imputations and other cleaning steps are not changing.  
+
+<br>
+
+So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways.
+</blockquote>
+
+<br>
 
 So I'm creating a small data 'pond' for this data.  I'm not going to over-engineer or even normalize it at this point, but I am going to break it up into dimensions and facts that I can join together in different ways. 
 
