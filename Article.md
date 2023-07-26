@@ -703,7 +703,7 @@ This chart shows how the model learned the data over several iterations (epochs)
 
 - The accuracy metric - how well the model predicted on the validations set - was also ok, but I still have some concern about how high the validation split accuracy started almost immediately, and although it did improve, the improvement was not smooth or deep.  
 
-<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_loss_accuracy.png" width="100%" />
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/3b284d2dc0a3ba5a43546a56bea4395d8e049468/images/ml_loss_accuracy.png" width="100%" />
 
 ##### The explainer
 The SHAP explainer helps us to understand what features the model learned were important to make predictions. 
