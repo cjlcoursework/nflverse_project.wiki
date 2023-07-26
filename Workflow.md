@@ -1,5 +1,5 @@
 
-<img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/nfl.png" alt="Project Files" width="100%">
+<img src="https://github.com/cjlcoursework/nflverse_project/blob/843c3ba97bcdabad5898a4dc8fcc5db40d516ad5/images/nfl.png" alt="Project Files" width="100%">
 
 <br>
 
