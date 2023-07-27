@@ -744,7 +744,7 @@ The model actually return percentage probabilities of wins and losses, and we us
 
 nfl_win_loss_deployment.ipynb
 
-This is still work in progress. 
+This is still work in progress.  It is not complete.
 
 In real-life we would be querying a match between two teams that have not yet played
 
@@ -760,7 +760,7 @@ In this first step towards that goal we
 
 - We have already used all of the 2022 season to validate the train the model, but we can still re-use it to build the deployment. At this point we are trying to build the mechanics, not create the predictions.
 
-The output of one week of request would look like
+The output of one week of requests is currently:
 
 ```
 2023-07-27 12:09:49,947 - INFO - Reading from tmp_weekly_play_actions
