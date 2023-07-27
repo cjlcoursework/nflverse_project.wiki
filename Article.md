@@ -739,6 +739,29 @@ The model actually return percentage probabilities of wins and losses, and we us
 <img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_2022_results.png" width="100%" />
 
 
+# Deployment
+
+nfl_win_loss_deployment.ipynb
+
+This is still work in progress. 
+
+In real-life we would be querying a match between two teams that have not yet played
+
+We would not have a record specifically for those teams facing off against each other, so we would have to create one.
+
+In this first step towards that goal we 
+
+- accept a request for two teams
+
+- take the offense and defense stats of each team and stitch them together into a ‘new’ X_Test record.
+
+- predict the outcome, and probably a level of confidence
+
+- We have already used all of the 2022 season to validate the train the model, but we can still re-use it to build the deployment. At this point we are trying to build the mechanics, not create the predictions.
+
+
+
+
 # Next steps
 
 - merge the history from experiment two back into the original dataset so we can see which teams where predicted incorrectly and why.
