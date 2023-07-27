@@ -738,6 +738,7 @@ The model actually return percentage probabilities of wins and losses, and we us
 
 <img src="https://github.com/cjlcoursework/nflverse_project/blob/14786c6c93beb48f63fd321036c0f2882376921b/images/ml_2022_results.png" width="100%" />
 
+<br>
 
 # Deployment
 
