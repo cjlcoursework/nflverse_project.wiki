@@ -9,7 +9,7 @@ In this write-up I'll share my journey to use machine learning to analyse NFL ga
 
 <br>
 
-> It's important to say up-front that it's likely not possible to predict game outcomes.  This project is an exercise in preparing and providing data to a machine learning model and seeing if we can get learning from the model.   I think we have shown in this project that with some effort the data can be used for machine learning
+> It's important to say up-front that it's likely not possible to predict game outcomes either with statistical models or machine learning.  This project is an exercise in preparing and providing data to a machine learning model and seeing if we can get learning from the model.   I think we have shown in this project that with some effort the data can be used for machine learning
 
 <br>
 
