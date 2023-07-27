@@ -758,7 +758,9 @@ In this first step towards that goal we
 
 - predict the outcome, and probably a level of confidence
 
-- We have already used all of the 2022 season to validate the train the model, but we can still re-use it to build the deployment. At this point we are trying to build the mechanics, not create the predictions.
+- We have already used all of the 2022 season to validate the train the model, but we can still re-use it to build the deployment. 
+
+- At this point we are trying to build the mechanics, not create the predictions, but using the existing data helps us validate that things are working
 
 The output of one week of requests is currently:
 
