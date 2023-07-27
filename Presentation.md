@@ -1,7 +1,7 @@
 **Lucid Chart** : [Best Res but you have to start the slide show with Presentation Build button](https://lucid.app/lucidchart/3004836c-937e-4290-8bbd-0da87fdaf0b2/edit?viewport_loc=293%2C277%2C1299%2C699%2CzWJf6XrFj-pF&invitationId=inv_a0225321-1cc9-4b50-9372-28012341a143)
 
 
-**Google Docs** : [Poor resolution but easy](https://docs.google.com/presentation/d/1ETkAaTTt-EN0JhYynKv9nIqDvmqcbsQd1pA-ODmSVw8/edit?usp=sharing)
+**Google Docs** : [Poor resolution but easy](https://docs.google.com/presentation/d/1YkbVnX_RdCNjWviY5CT-lypBvMlA0CZ7APVh0Dms5Dk/edit?usp=sharing)
 
 
 This is a quick copy of the slides - they are not the latest. but just to provide an idea:
