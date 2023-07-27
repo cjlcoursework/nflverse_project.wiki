@@ -760,7 +760,32 @@ In this first step towards that goal we
 
 - We have already used all of the 2022 season to validate the train the model, but we can still re-use it to build the deployment. At this point we are trying to build the mechanics, not create the predictions.
 
+The output of one week of request would look like
 
+```
+2023-07-27 12:09:49,947 - INFO - Reading from tmp_weekly_play_actions
+
+Will generate 16 requests
+Request a prediction for ARI vs KC		results: prediction: 0, actual: 0  	correct 
+Request a prediction for SEA vs DEN		results: prediction: 1, actual: 1  	correct 
+Request a prediction for DAL vs TB		results: prediction: 0, actual: 0  	correct 
+Request a prediction for DET vs PHI		results: prediction: 0, actual: 0  	correct 
+Request a prediction for HOU vs IND		results: prediction: 0, actual: 1  	 
+Request a prediction for LA vs BUF		results: prediction: 0, actual: 0  	correct 
+Request a prediction for CAR vs CLE		results: prediction: 0, actual: 0  	correct 
+Request a prediction for CHI vs SF		results: prediction: 1, actual: 1  	correct 
+Request a prediction for MIA vs NE		results: prediction: 1, actual: 1  	correct 
+Request a prediction for CIN vs PIT		results: prediction: 0, actual: 0  	correct 
+Request a prediction for NYJ vs BAL		results: prediction: 0, actual: 0  	correct 
+Request a prediction for WAS vs JAX		results: prediction: 1, actual: 1  	correct 
+Request a prediction for MIN vs GB		results: prediction: 1, actual: 1  	correct 
+Request a prediction for TEN vs NYG		results: prediction: 0, actual: 0  	correct 
+Request a prediction for ATL vs NO		results: prediction: 1, actual: 0  	 
+Request a prediction for LAC vs LV		results: prediction: 1, actual: 1  	correct 
+
+total requests: 16,  correct predictions: 14,  accuracy: 0.875
+
+```
 
 
 # Next steps
