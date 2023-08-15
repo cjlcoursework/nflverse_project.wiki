@@ -31,10 +31,8 @@ We explode the embedded participation players into separate rows that can be joi
 " target="_blank"><img src="http://img.youtube.com/vi/cdbxjafL9G8/0.jpg" 
 alt="Intro" width="240" height="180" border="10" /></a>
 
-In addition to imputing and cleaning, we also segment some of the monolithic datasets into smaller more useable tables
 
-<br>
-We pull out player events from the play-by-play dataset so they can be joined on player_id and rolled up to team events.
+We then pull out player events from the play-by-play dataset so they can be joined on player_id and rolled up to team events.
 
 <br>
 
