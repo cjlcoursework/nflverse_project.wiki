@@ -42,7 +42,7 @@ alt="Intro" width="240" height="180" border="10" /></a>
 
 ### Creating the Weekly Stats Dataset
 
-Blah Blah
+This section 
 
 <br>
 
@@ -52,7 +52,7 @@ alt="Intro" width="240" height="180" border="10" /></a>
 
 <br>
 
-Blah Blah
+This section contains the full run and a breakout section for examining the SQL statements used 
 
 <br>
 
