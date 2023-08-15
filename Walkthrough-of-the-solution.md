@@ -41,4 +41,26 @@ We then pull out player events from the play-by-play dataset so they can be join
 alt="Intro" width="240" height="180" border="10" /></a>
 
 ### Creating the Weekly Stats Dataset
+
+Blah Blah
+
 <br>
+
+<a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=T_jhoXKHNKw)
+" target="_blank"><img src="http://img.youtube.com/vi/T_jhoXKHNKw/0.jpg" 
+alt="Intro" width="240" height="180" border="10" /></a>
+
+<br>
+
+Blah Blah
+
+<br>
+
+<a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=JZZzpfIW9i0)
+" target="_blank"><img src="http://img.youtube.com/vi/JZZzpfIW9i0/0.jpg" 
+alt="Intro" width="240" height="180" border="10" /></a>
+
+
+
+
+
