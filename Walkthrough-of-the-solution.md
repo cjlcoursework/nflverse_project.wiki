@@ -1,8 +1,14 @@
 
 
-The full playlist
+# The full playlist
 
-https://www.youtube.com/playlist?list=PLnqWBkJn0l4ED-fA-LwFqOYDix5B07_Xk
+Listen to the whole playlist here [Springboard Capstone](https://www.youtube.com/playlist?list=PLnqWBkJn0l4ED-fA-LwFqOYDix5B07_Xk)
+
+---
+
+# Or pick and chose
+
+
 
 
 ### Introduction
