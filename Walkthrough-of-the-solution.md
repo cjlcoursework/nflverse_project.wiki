@@ -22,9 +22,8 @@ alt="Intro" width="240" height="180" border="10" /></a>
 
 In addition to imputing and cleaning, we also segment some of the monolithic datasets into smaller more useable tables.
 
-<br>
+We first explode the embedded participation players into separate rows that can be joined on player_id.
 
-We explode the embedded participation players into separate rows that can be joined on player_id.
 <br>
 
 <a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=cdbxjafL9G8)
