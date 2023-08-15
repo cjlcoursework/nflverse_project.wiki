@@ -1,6 +1,6 @@
 
 ### Introduction
-A brief introduction to the project
+`A brief introduction to the project`
 
 <a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=bCa2RSnNwic)
 " target="_blank"><img src="http://img.youtube.com/vi/bCa2RSnNwic/0.jpg" 
