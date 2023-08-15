@@ -1,10 +1,9 @@
 
 ### Introduction
 A brief introduction to the project
-
 <a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=bCa2RSnNwic)
 " target="_blank"><img src="http://img.youtube.com/vi/bCa2RSnNwic/0.jpg" 
-alt="Intro" width="160" height="90" border="5" /></a>
+alt="Intro" width="160" height="90" border="5" /></a>.  Blah Blah
 
 
 ### Downloading the NFLverse datasets
