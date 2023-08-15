@@ -4,7 +4,7 @@ A brief introduction to the project
 
 <a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=bCa2RSnNwic)
 " target="_blank"><img src="http://img.youtube.com/vi/bCa2RSnNwic/0.jpg" 
-alt="Intro" width="120" height="60" border="5" /></a>
+alt="Intro" width="120" height="75" border="5" /></a>
 
 
 ### Downloading the NFLverse datasets
