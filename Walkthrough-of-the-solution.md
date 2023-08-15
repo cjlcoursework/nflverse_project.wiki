@@ -1,7 +1,5 @@
 
-### Capstone
-
-Introduction
+### Introduction
 <br>
 
 
