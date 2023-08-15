@@ -42,7 +42,7 @@ alt="Intro" width="240" height="180" border="10" /></a>
 
 ### Creating the Weekly Stats Dataset
 
-This section 
+This section shows how we are building a team week aggregation from the play actions and stats datasets.
 
 <br>
 
@@ -52,7 +52,7 @@ alt="Intro" width="240" height="180" border="10" /></a>
 
 <br>
 
-This section contains the full run and a breakout section for examining the SQL statements used 
+This section demos the full weekly stats run and and a breakout section for examining the SQL statements used 
 
 <br>
 
