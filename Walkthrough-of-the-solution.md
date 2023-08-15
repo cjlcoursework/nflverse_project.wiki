@@ -45,6 +45,12 @@ alt="Intro" width="160" height="90" border="10" /></a>
 alt="Intro" width="160" height="90" border="10" /></a>
 
 
+### Binary Classification Experiment
 
+`We use our weekly data to run a simple binary classification experiment using a neural network`
+
+<a href="http://www.youtube.com/watch?vq=hd1440&feature=player_embedded&v=O8AoBH8waVU)
+" target="_blank"><img src="http://img.youtube.com/vi/O8AoBH8waVU/0.jpg" 
+alt="Intro" width="160" height="90" border="10" /></a>
 
 
