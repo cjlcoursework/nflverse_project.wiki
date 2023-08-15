@@ -1,4 +1,10 @@
 
+
+The full playlist
+
+https://www.youtube.com/playlist?list=PLnqWBkJn0l4ED-fA-LwFqOYDix5B07_Xk
+
+
 ### Introduction
 `A brief introduction to the project`
 
