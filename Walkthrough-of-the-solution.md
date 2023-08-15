@@ -2,7 +2,7 @@
 
 # The full playlist
 
-Listen to the whole playlist here: [Springboard Capstone](https://www.youtube.com/playlist?list=PLnqWBkJn0l4ED-fA-LwFqOYDix5B07_Xk)
+Listen to the whole playlist here: [Springboard Capstone](https://www.youtube.com/playlist?vq=hd1440&list=PLnqWBkJn0l4ED-fA-LwFqOYDix5B07_Xk)
 
 
 ---
