@@ -9,7 +9,7 @@ You can find the code for this project [Here](https://github.com/cjlcoursework/n
 
 - [Documentation](Documentation). -- credenza-ware presentation
 
-- [Technical Walkthrough](Technical Walkthrough). -- the main 'write-up' for understanding the project
+- [Walkthrough](Walkthrough). -- the main 'write-up' for understanding the project
 
 - [Structure](Structure) -- how the project files and directories are structured
 
